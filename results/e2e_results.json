@@ -1,0 +1,95 @@
+{
+  "passed": true,
+  "health": {
+    "status": "ok",
+    "model_loaded": true,
+    "model_path": "/home/claude/BaretAsist/model/weights/best.pt",
+    "classes": [
+      "helmet",
+      "head"
+    ],
+    "detail": null
+  },
+  "images": [
+    {
+      "image": "hard_hat_workers1043.png",
+      "api": {
+        "total_heads": 4,
+        "with_helmet": 4,
+        "without_helmet": 0,
+        "uncertain": 0,
+        "compliance_rate": 100,
+        "safety_status": "safe"
+      },
+      "ground_truth": {
+        "helmet": 4,
+        "head": 0
+      },
+      "round_trip_ms": 71,
+      "server_inference_ms": 49.1,
+      "ok_counts_match_detection_list": true,
+      "ok_matches_direct_model": true,
+      "ok_annotated_image": true
+    },
+    {
+      "image": "hard_hat_workers1108.png",
+      "api": {
+        "total_heads": 5,
+        "with_helmet": 2,
+        "without_helmet": 3,
+        "uncertain": 0,
+        "compliance_rate": 40,
+        "safety_status": "violation"
+      },
+      "ground_truth": {
+        "helmet": 2,
+        "head": 3
+      },
+      "round_trip_ms": 62,
+      "server_inference_ms": 43.2,
+      "ok_counts_match_detection_list": true,
+      "ok_matches_direct_model": true,
+      "ok_annotated_image": true
+    },
+    {
+      "image": "hard_hat_workers4732.png",
+      "api": {
+        "total_heads": 17,
+        "with_helmet": 12,
+        "without_helmet": 4,
+        "uncertain": 1,
+        "compliance_rate": 70.6,
+        "safety_status": "violation"
+      },
+      "ground_truth": {
+        "helmet": 14,
+        "head": 10
+      },
+      "round_trip_ms": 78,
+      "server_inference_ms": 49.9,
+      "ok_counts_match_detection_list": true,
+      "ok_matches_direct_model": true,
+      "ok_annotated_image": true
+    }
+  ],
+  "error_handling": {
+    "checks": {
+      "wrong_type_415": true,
+      "corrupt_422": true,
+      "unreachable_message": true
+    },
+    "messages_shown_to_user": {
+      "wrong_type": {
+        "status": 415,
+        "message": "Desteklenmeyen dosya türü. jpg, png, webp veya bmp yükleyin."
+      },
+      "corrupt": {
+        "status": 422,
+        "message": "Görsel çözümlenemedi; dosya bozuk veya görsel değil."
+      },
+      "unreachable": {
+        "message": "Sunucuya ulaşılamadı. Telefon ile bilgisayar aynı Wi-Fi ağında mı ve sunucu adresi doğru mu?"
+      }
+    }
+  }
+}

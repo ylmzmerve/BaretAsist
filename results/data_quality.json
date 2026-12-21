@@ -1,0 +1,94 @@
+{
+  "images": 5000,
+  "file_format": {
+    "PNG": 5000
+  },
+  "pil_mode_channels": {
+    "RGB": 5000
+  },
+  "note_channels": "PNG dosyaları RGB (3 kanal, kanal başına 8 bit). Model de 3 kanallı RGB giriş alır.",
+  "brightness": {
+    "min": 10.13,
+    "p5": 68.44,
+    "median": 128.24,
+    "p95": 182.44,
+    "max": 232.34
+  },
+  "contrast": {
+    "min": 18.95,
+    "p5": 41.09,
+    "median": 61.89,
+    "p95": 83.93,
+    "max": 109.45
+  },
+  "blur_laplacian_var": {
+    "min": 45.12,
+    "p5": 249.65,
+    "median": 865.69,
+    "p95": 3058.77,
+    "max": 21426.31
+  },
+  "noise_std": {
+    "min": 1.46,
+    "p5": 3.31,
+    "median": 6.79,
+    "p95": 13.62,
+    "max": 34.15
+  },
+  "saturation": {
+    "min": 0.0,
+    "p5": 24.09,
+    "median": 57.9,
+    "p95": 117.06,
+    "max": 215.84
+  },
+  "clipped_ratio": {
+    "min": 0.0,
+    "p5": 0.0,
+    "median": 0.01,
+    "p95": 0.24,
+    "max": 0.89
+  },
+  "quality_flags_percent": {
+    "karanlık (parlaklık < 60)": 3.38,
+    "aşırı parlak (parlaklık > 190)": 3.32,
+    "düşük kontrast (std < 35)": 1.92,
+    "bulanık (Laplace varyansı < 100)": 0.32,
+    "pozlama sorunu (piksellerin >%10'u kırpılmış)": 17.72
+  },
+  "box_size_px": {
+    "helmet": {
+      "min": 4.47,
+      "p5": 12.96,
+      "median": 31.31,
+      "p95": 88.98,
+      "max": 295.49
+    },
+    "head": {
+      "min": 6.93,
+      "p5": 13.27,
+      "median": 25.98,
+      "p95": 58.22,
+      "max": 161.77
+    }
+  },
+  "box_size_buckets": {
+    "helmet": {
+      "küçük (<20 px)": 4232,
+      "orta (20-40 px)": 7945,
+      "büyük (≥40 px)": 6788
+    },
+    "head": {
+      "küçük (<20 px)": 1577,
+      "orta (20-40 px)": 3173,
+      "büyük (≥40 px)": 1035
+    }
+  },
+  "objects_per_image": {
+    "min": 1.0,
+    "p5": 1.0,
+    "median": 4.0,
+    "p95": 13.0,
+    "max": 68.0
+  }
+}

@@ -1,0 +1,10 @@
+dataset/raw/
+dataset/yolo/images/
+dataset/yolo/labels/
+*.cache
+__pycache__/
+.pytest_cache/
+.venv/
+model/runs/*/weights/
+dataset/yolo_v2/images/
+dataset/yolo_v2/labels/

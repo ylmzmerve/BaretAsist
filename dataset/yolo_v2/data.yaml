@@ -1,0 +1,10 @@
+# BaretAsist v2 – Hard Hat Workers (v1) + HardHat-Vest v3 alt kümesi (CC0)
+# 'path' yazılmaz: Ultralytics bu dosyanın klasörünü kök kabul eder.
+train: images/train
+val: images/val
+test: images/test_v1
+
+nc: 2
+names:
+  0: helmet
+  1: head

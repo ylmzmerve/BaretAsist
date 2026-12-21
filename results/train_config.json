@@ -1,0 +1,14 @@
+{
+  "run_dir": "/home/claude/BaretAsist/model/runs/baret_yolov8n",
+  "best": "/home/claude/BaretAsist/model/weights/best.pt",
+  "data": "/home/claude/BaretAsist/dataset/yolo/data.yaml",
+  "weights": "/home/claude/BaretAsist/model/weights/yolov8n.pt",
+  "epochs": 12,
+  "imgsz": 416,
+  "batch": 16,
+  "device": "cpu",
+  "workers": 2,
+  "patience": 15,
+  "fraction": 1.0,
+  "name": "baret_yolov8n"
+}

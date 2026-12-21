@@ -1,0 +1,14 @@
+{
+  "backend_rss_after_model_load_mb": 812.8,
+  "backend_rss_peak_during_30_requests_mb": 824.9,
+  "request_round_trip_ms": {
+    "median": 50.5,
+    "min": 45.6,
+    "max": 63.8,
+    "n": 30
+  },
+  "server_inference_ms_last": 51.0,
+  "response_size_kb_last": 62.8,
+  "model_file_mb": 6.47,
+  "hardware": "2 çekirdekli CPU, GPU yok"
+}

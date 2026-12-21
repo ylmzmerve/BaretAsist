@@ -1,0 +1,65 @@
+{
+  "opened_url": "http://<IP>:8766/app/",
+  "auto_server_mode": true,
+  "server_address_field": "http://<IP>:8766",
+  "server_down_message_shown": true,
+  "accessed_via": "makinenin ağ IP adresi (telefonun yapacağı gibi)",
+  "images": [
+    {
+      "image": "hard_hat_workers1043.png",
+      "ui": {
+        "total_heads": 4,
+        "with_helmet": 4,
+        "without_helmet": 0,
+        "uncertain": 0
+      },
+      "python": {
+        "total_heads": 4,
+        "with_helmet": 4,
+        "without_helmet": 0,
+        "uncertain": 0
+      },
+      "predict_request_sent": true,
+      "same_counts": true
+    },
+    {
+      "image": "hard_hat_workers1108.png",
+      "ui": {
+        "total_heads": 5,
+        "with_helmet": 2,
+        "without_helmet": 3,
+        "uncertain": 0
+      },
+      "python": {
+        "total_heads": 5,
+        "with_helmet": 2,
+        "without_helmet": 3,
+        "uncertain": 0
+      },
+      "predict_request_sent": true,
+      "same_counts": true
+    },
+    {
+      "image": "hard_hat_workers4732.png",
+      "ui": {
+        "total_heads": 17,
+        "with_helmet": 12,
+        "without_helmet": 4,
+        "uncertain": 1
+      },
+      "python": {
+        "total_heads": 17,
+        "with_helmet": 12,
+        "without_helmet": 4,
+        "uncertain": 1
+      },
+      "predict_request_sent": true,
+      "same_counts": true
+    }
+  ],
+  "same_counts": "3/3",
+  "all_predict_requests_sent": true,
+  "model_downloaded_to_phone": false,
+  "page_errors": [],
+  "passed": true
+}

@@ -1,0 +1,15 @@
+{
+  "run_dir": "/home/claude/BaretAsist/model/runs/baseline_scratch_yolov8n",
+  "best": "/home/claude/BaretAsist/model/weights/baseline_scratch.pt",
+  "data": "/home/claude/BaretAsist/dataset/yolo/data.yaml",
+  "weights": "yolov8n.yaml",
+  "epochs": 12,
+  "imgsz": 416,
+  "batch": 16,
+  "device": "cpu",
+  "workers": 2,
+  "patience": 15,
+  "fraction": 1.0,
+  "name": "baseline_scratch_yolov8n",
+  "save_as": "baseline_scratch.pt"
+}

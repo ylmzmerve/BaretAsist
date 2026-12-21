@@ -1,0 +1,43 @@
+{
+  "matched_pairs": 5000,
+  "kept_images": 5000,
+  "class_map": {
+    "helmet": 0,
+    "head": 1
+  },
+  "dropped_objects": {
+    "class:person": 751,
+    "degenerate_box": 1
+  },
+  "skipped": {
+    "corrupt_image": 0,
+    "xml_error": 0,
+    "no_valid_object": "0 (boş etiketle tutuldu)"
+  },
+  "hash_threshold": 6,
+  "near_duplicate_groups": 98,
+  "images_in_duplicate_groups": 204,
+  "largest_group": 4,
+  "groups_spanning_multiple_splits": 0,
+  "splits": {
+    "train": {
+      "images": 3500,
+      "helmet": 13198,
+      "head": 4205,
+      "empty": 0
+    },
+    "val": {
+      "images": 750,
+      "helmet": 2878,
+      "head": 675,
+      "empty": 0
+    },
+    "test": {
+      "images": 750,
+      "helmet": 2889,
+      "head": 905,
+      "empty": 0
+    }
+  },
+  "seed": 42
+}

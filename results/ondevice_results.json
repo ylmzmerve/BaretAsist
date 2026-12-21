@@ -1,0 +1,208 @@
+{
+  "backend_running": false,
+  "served_from_subpath": "/app/",
+  "images": [
+    {
+      "image": "hard_hat_workers1043.png",
+      "size": "416x416",
+      "on_device": {
+        "total_heads": 4,
+        "with_helmet": 4,
+        "without_helmet": 0,
+        "uncertain": 0,
+        "inference_ms": 281
+      },
+      "python_pytorch": {
+        "total_heads": 4,
+        "with_helmet": 4,
+        "without_helmet": 0,
+        "uncertain": 0
+      },
+      "same_counts": true
+    },
+    {
+      "image": "hard_hat_workers1108.png",
+      "size": "416x416",
+      "on_device": {
+        "total_heads": 5,
+        "with_helmet": 2,
+        "without_helmet": 3,
+        "uncertain": 0,
+        "inference_ms": 152
+      },
+      "python_pytorch": {
+        "total_heads": 5,
+        "with_helmet": 2,
+        "without_helmet": 3,
+        "uncertain": 0
+      },
+      "same_counts": true
+    },
+    {
+      "image": "hard_hat_workers4732.png",
+      "size": "416x415",
+      "on_device": {
+        "total_heads": 17,
+        "with_helmet": 12,
+        "without_helmet": 4,
+        "uncertain": 1,
+        "inference_ms": 151
+      },
+      "python_pytorch": {
+        "total_heads": 17,
+        "with_helmet": 12,
+        "without_helmet": 4,
+        "uncertain": 1
+      },
+      "same_counts": true
+    },
+    {
+      "image": "hard_hat_workers2520.png",
+      "size": "416x415",
+      "on_device": {
+        "total_heads": 2,
+        "with_helmet": 2,
+        "without_helmet": 0,
+        "uncertain": 0,
+        "inference_ms": 143
+      },
+      "python_pytorch": {
+        "total_heads": 2,
+        "with_helmet": 2,
+        "without_helmet": 0,
+        "uncertain": 0
+      },
+      "same_counts": true
+    },
+    {
+      "image": "hard_hat_workers465.png",
+      "size": "416x415",
+      "on_device": {
+        "total_heads": 2,
+        "with_helmet": 1,
+        "without_helmet": 0,
+        "uncertain": 1,
+        "inference_ms": 148
+      },
+      "python_pytorch": {
+        "total_heads": 2,
+        "with_helmet": 1,
+        "without_helmet": 0,
+        "uncertain": 1
+      },
+      "same_counts": true
+    },
+    {
+      "image": "hard_hat_workers4386.png",
+      "size": "416x416",
+      "on_device": {
+        "total_heads": 16,
+        "with_helmet": 0,
+        "without_helmet": 14,
+        "uncertain": 2,
+        "inference_ms": 165
+      },
+      "python_pytorch": {
+        "total_heads": 16,
+        "with_helmet": 0,
+        "without_helmet": 14,
+        "uncertain": 2
+      },
+      "same_counts": true
+    },
+    {
+      "image": "hard_hat_workers191.png",
+      "size": "416x415",
+      "on_device": {
+        "total_heads": 4,
+        "with_helmet": 4,
+        "without_helmet": 0,
+        "uncertain": 0,
+        "inference_ms": 148
+      },
+      "python_pytorch": {
+        "total_heads": 4,
+        "with_helmet": 4,
+        "without_helmet": 0,
+        "uncertain": 0
+      },
+      "same_counts": true
+    },
+    {
+      "image": "hard_hat_workers3304.png",
+      "size": "416x415",
+      "on_device": {
+        "total_heads": 1,
+        "with_helmet": 1,
+        "without_helmet": 0,
+        "uncertain": 0,
+        "inference_ms": 156
+      },
+      "python_pytorch": {
+        "total_heads": 1,
+        "with_helmet": 1,
+        "without_helmet": 0,
+        "uncertain": 0
+      },
+      "same_counts": true
+    },
+    {
+      "image": "hard_hat_workers4732.png",
+      "size": "416x415",
+      "on_device": {
+        "total_heads": 17,
+        "with_helmet": 12,
+        "without_helmet": 4,
+        "uncertain": 1,
+        "inference_ms": 156
+      },
+      "python_pytorch": {
+        "total_heads": 17,
+        "with_helmet": 12,
+        "without_helmet": 4,
+        "uncertain": 1
+      },
+      "same_counts": true
+    },
+    {
+      "image": "hard_hat_workers3958.png",
+      "size": "416x415",
+      "on_device": {
+        "total_heads": 2,
+        "with_helmet": 1,
+        "without_helmet": 0,
+        "uncertain": 1,
+        "inference_ms": 152
+      },
+      "python_pytorch": {
+        "total_heads": 2,
+        "with_helmet": 1,
+        "without_helmet": 0,
+        "uncertain": 1
+      },
+      "same_counts": true
+    },
+    {
+      "image": "telefon_4032x3024.jpg",
+      "size": "4032x3024",
+      "on_device": {
+        "total_heads": 5,
+        "with_helmet": 2,
+        "without_helmet": 3,
+        "uncertain": 0,
+        "inference_ms": 153
+      },
+      "python_pytorch": {
+        "total_heads": 5,
+        "with_helmet": 2,
+        "without_helmet": 3,
+        "uncertain": 0
+      },
+      "same_counts": true
+    }
+  ],
+  "same_counts": "11/11",
+  "page_errors": [],
+  "requests_to_other_hosts": [],
+  "note": "Sayılar ekranda görünen değerlerden okunmuştur. inference_ms masaüstü Chrome (2 vCPU) içindir; iPhone'da farklı olabilir."
+}

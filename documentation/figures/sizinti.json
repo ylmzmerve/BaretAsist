@@ -1,0 +1,6 @@
+{
+  "threshold": 6,
+  "ours_test_with_near_dup_in_train": 0,
+  "random_test_with_near_dup_in_train": 14,
+  "n_test": 750
+}

@@ -1,0 +1,334 @@
+{
+  "Nesne ölçeği": {
+    "küçük <20px": {
+      "tümü": {
+        "n": 987,
+        "recall": 0.677,
+        "wrong_class_rate": 0.009,
+        "miss_rate": 0.314
+      },
+      "helmet": {
+        "n": 725,
+        "recall": 0.65,
+        "wrong_class_rate": 0.004,
+        "miss_rate": 0.346
+      },
+      "head": {
+        "n": 262,
+        "recall": 0.752,
+        "wrong_class_rate": 0.023,
+        "miss_rate": 0.225
+      }
+    },
+    "orta 20-40px": {
+      "tümü": {
+        "n": 1720,
+        "recall": 0.892,
+        "wrong_class_rate": 0.012,
+        "miss_rate": 0.097
+      },
+      "helmet": {
+        "n": 1208,
+        "recall": 0.887,
+        "wrong_class_rate": 0.014,
+        "miss_rate": 0.099
+      },
+      "head": {
+        "n": 512,
+        "recall": 0.902,
+        "wrong_class_rate": 0.006,
+        "miss_rate": 0.092
+      }
+    },
+    "büyük ≥40px": {
+      "tümü": {
+        "n": 1087,
+        "recall": 0.937,
+        "wrong_class_rate": 0.005,
+        "miss_rate": 0.058
+      },
+      "helmet": {
+        "n": 956,
+        "recall": 0.942,
+        "wrong_class_rate": 0.002,
+        "miss_rate": 0.055
+      },
+      "head": {
+        "n": 131,
+        "recall": 0.901,
+        "wrong_class_rate": 0.023,
+        "miss_rate": 0.076
+      }
+    }
+  },
+  "Aydınlatma": {
+    "karanlık <90": {
+      "tümü": {
+        "n": 477,
+        "recall": 0.748,
+        "wrong_class_rate": 0.017,
+        "miss_rate": 0.235
+      },
+      "helmet": {
+        "n": 439,
+        "recall": 0.747,
+        "wrong_class_rate": 0.016,
+        "miss_rate": 0.237
+      },
+      "head": {
+        "n": 38,
+        "recall": 0.763,
+        "wrong_class_rate": 0.026,
+        "miss_rate": 0.211
+      }
+    },
+    "normal": {
+      "tümü": {
+        "n": 3072,
+        "recall": 0.866,
+        "wrong_class_rate": 0.007,
+        "miss_rate": 0.126
+      },
+      "helmet": {
+        "n": 2228,
+        "recall": 0.867,
+        "wrong_class_rate": 0.006,
+        "miss_rate": 0.127
+      },
+      "head": {
+        "n": 844,
+        "recall": 0.865,
+        "wrong_class_rate": 0.011,
+        "miss_rate": 0.124
+      }
+    },
+    "parlak >170": {
+      "tümü": {
+        "n": 245,
+        "recall": 0.829,
+        "wrong_class_rate": 0.012,
+        "miss_rate": 0.159
+      },
+      "helmet": {
+        "n": 222,
+        "recall": 0.833,
+        "wrong_class_rate": 0.005,
+        "miss_rate": 0.162
+      },
+      "head": {
+        "n": 23,
+        "recall": 0.783,
+        "wrong_class_rate": 0.087,
+        "miss_rate": 0.13
+      }
+    }
+  },
+  "Keskinlik": {
+    "düşük <400": {
+      "tümü": {
+        "n": 500,
+        "recall": 0.896,
+        "wrong_class_rate": 0.012,
+        "miss_rate": 0.092
+      },
+      "helmet": {
+        "n": 311,
+        "recall": 0.897,
+        "wrong_class_rate": 0.0,
+        "miss_rate": 0.103
+      },
+      "head": {
+        "n": 189,
+        "recall": 0.894,
+        "wrong_class_rate": 0.032,
+        "miss_rate": 0.074
+      }
+    },
+    "orta": {
+      "tümü": {
+        "n": 2443,
+        "recall": 0.855,
+        "wrong_class_rate": 0.008,
+        "miss_rate": 0.137
+      },
+      "helmet": {
+        "n": 1871,
+        "recall": 0.855,
+        "wrong_class_rate": 0.007,
+        "miss_rate": 0.138
+      },
+      "head": {
+        "n": 572,
+        "recall": 0.857,
+        "wrong_class_rate": 0.009,
+        "miss_rate": 0.135
+      }
+    },
+    "yüksek >1500": {
+      "tümü": {
+        "n": 851,
+        "recall": 0.804,
+        "wrong_class_rate": 0.011,
+        "miss_rate": 0.186
+      },
+      "helmet": {
+        "n": 707,
+        "recall": 0.801,
+        "wrong_class_rate": 0.011,
+        "miss_rate": 0.188
+      },
+      "head": {
+        "n": 144,
+        "recall": 0.819,
+        "wrong_class_rate": 0.007,
+        "miss_rate": 0.174
+      }
+    }
+  },
+  "Kalabalık": {
+    "1-3 kişi": {
+      "tümü": {
+        "n": 702,
+        "recall": 0.885,
+        "wrong_class_rate": 0.007,
+        "miss_rate": 0.108
+      },
+      "helmet": {
+        "n": 683,
+        "recall": 0.892,
+        "wrong_class_rate": 0.003,
+        "miss_rate": 0.105
+      },
+      "head": {
+        "n": 19,
+        "recall": 0.632,
+        "wrong_class_rate": 0.158,
+        "miss_rate": 0.211
+      }
+    },
+    "4-9 kişi": {
+      "tümü": {
+        "n": 1727,
+        "recall": 0.86,
+        "wrong_class_rate": 0.008,
+        "miss_rate": 0.131
+      },
+      "helmet": {
+        "n": 1399,
+        "recall": 0.856,
+        "wrong_class_rate": 0.006,
+        "miss_rate": 0.138
+      },
+      "head": {
+        "n": 328,
+        "recall": 0.878,
+        "wrong_class_rate": 0.018,
+        "miss_rate": 0.104
+      }
+    },
+    "≥10 kişi": {
+      "tümü": {
+        "n": 1365,
+        "recall": 0.816,
+        "wrong_class_rate": 0.011,
+        "miss_rate": 0.173
+      },
+      "helmet": {
+        "n": 807,
+        "recall": 0.789,
+        "wrong_class_rate": 0.015,
+        "miss_rate": 0.196
+      },
+      "head": {
+        "n": 558,
+        "recall": 0.855,
+        "wrong_class_rate": 0.005,
+        "miss_rate": 0.14
+      }
+    }
+  },
+  "Örtüşme": {
+    "tek başına": {
+      "tümü": {
+        "n": 2813,
+        "recall": 0.857,
+        "wrong_class_rate": 0.008,
+        "miss_rate": 0.135
+      },
+      "helmet": {
+        "n": 2238,
+        "recall": 0.853,
+        "wrong_class_rate": 0.006,
+        "miss_rate": 0.141
+      },
+      "head": {
+        "n": 575,
+        "recall": 0.871,
+        "wrong_class_rate": 0.017,
+        "miss_rate": 0.111
+      }
+    },
+    "başka kutuyla örtüşen": {
+      "tümü": {
+        "n": 981,
+        "recall": 0.826,
+        "wrong_class_rate": 0.011,
+        "miss_rate": 0.163
+      },
+      "helmet": {
+        "n": 651,
+        "recall": 0.82,
+        "wrong_class_rate": 0.014,
+        "miss_rate": 0.166
+      },
+      "head": {
+        "n": 330,
+        "recall": 0.836,
+        "wrong_class_rate": 0.006,
+        "miss_rate": 0.158
+      }
+    }
+  },
+  "Kadraj": {
+    "tam görünen": {
+      "tümü": {
+        "n": 3141,
+        "recall": 0.863,
+        "wrong_class_rate": 0.008,
+        "miss_rate": 0.129
+      },
+      "helmet": {
+        "n": 2375,
+        "recall": 0.861,
+        "wrong_class_rate": 0.007,
+        "miss_rate": 0.133
+      },
+      "head": {
+        "n": 766,
+        "recall": 0.871,
+        "wrong_class_rate": 0.013,
+        "miss_rate": 0.116
+      }
+    },
+    "kenarda kesik": {
+      "tümü": {
+        "n": 653,
+        "recall": 0.781,
+        "wrong_class_rate": 0.012,
+        "miss_rate": 0.207
+      },
+      "helmet": {
+        "n": 514,
+        "recall": 0.778,
+        "wrong_class_rate": 0.012,
+        "miss_rate": 0.21
+      },
+      "head": {
+        "n": 139,
+        "recall": 0.791,
+        "wrong_class_rate": 0.014,
+        "miss_rate": 0.194
+      }
+    }
+  }
+}

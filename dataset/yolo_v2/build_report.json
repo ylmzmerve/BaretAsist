@@ -1,0 +1,57 @@
+{
+  "source_dataset": "muhammetzahitaydn/hardhat-vest-dataset-v3 (Kaggle, CC0: Public Domain)",
+  "pool_selected": 5311,
+  "kept_new_images": 5155,
+  "excluded": {
+    "hard_hat_workers (v1 ile aynı kaynak)": 3191,
+    "baret/baş etiketi yok (yalnızca yelek)": 133,
+    "v1 doğrulama/test ile yakın kopya": 23
+  },
+  "near_duplicate_groups_in_new": 58,
+  "groups_spanning_multiple_splits": 0,
+  "new_data_by_split": {
+    "train": {
+      "images": 3608,
+      "src:bPartB_N": 1620,
+      "head": 42677,
+      "src:bPartA_N": 387,
+      "src:aN": 383,
+      "src:bN": 190,
+      "helmet": 5208,
+      "src:N": 734,
+      "src:bpartN_N": 174,
+      "src:pos_N": 120
+    },
+    "test_yeni": {
+      "images": 1031,
+      "src:bPartB_N": 487,
+      "head": 16315,
+      "src:bPartA_N": 104,
+      "src:N": 193,
+      "helmet": 1377,
+      "src:bpartN_N": 61,
+      "src:bN": 51,
+      "src:aN": 99,
+      "src:pos_N": 36
+    },
+    "val": {
+      "images": 516,
+      "src:bPartB_N": 204,
+      "head": 4762,
+      "src:bPartA_N": 109,
+      "src:N": 100,
+      "helmet": 625,
+      "src:aN": 52,
+      "src:bN": 19,
+      "src:bpartN_N": 21,
+      "src:pos_N": 11
+    }
+  },
+  "v2_totals": {
+    "train": 7108,
+    "val": 1266,
+    "test_v1": 750,
+    "test_yeni": 1031
+  },
+  "seed": 42
+}

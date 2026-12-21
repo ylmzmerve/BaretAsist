@@ -1,0 +1,11 @@
+# BaretAsist - Hard Hat Detection (YOLO formatı)
+# 'path' bilinçli olarak yazılmaz: Ultralytics bu dosyanın klasörünü kök kabul eder,
+# böylece proje başka bir bilgisayara taşındığında da çalışır.
+train: images/train
+val: images/val
+test: images/test
+
+nc: 2
+names:
+  0: helmet
+  1: head

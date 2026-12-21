@@ -1,0 +1,44 @@
+{
+  "raw_dir": "dataset/raw",
+  "image_files": 5000,
+  "xml_files": 5000,
+  "matched_pairs": 5000,
+  "images_without_xml": [],
+  "xml_without_image": [],
+  "folders": [
+    "annotations",
+    "images"
+  ],
+  "parsed_images": 5000,
+  "class_object_counts": {
+    "helmet": 18966,
+    "head": 5785,
+    "person": 751
+  },
+  "images_containing_class": {
+    "head": 920,
+    "helmet": 4581,
+    "person": 158
+  },
+  "image_sizes": {
+    "416x415": 2461,
+    "416x416": 2192,
+    "415x416": 324,
+    "415x415": 23
+  },
+  "objects_per_image": {
+    "mean": 5.1,
+    "max": 68
+  },
+  "corrupt_images": [],
+  "xml_parse_errors": [],
+  "xml_size_mismatch_count": 0,
+  "xml_size_mismatch_examples": [],
+  "invalid_boxes_count": 0,
+  "invalid_boxes_examples": [],
+  "out_of_bounds_boxes_count": 0,
+  "out_of_bounds_examples": [],
+  "images_without_objects": 0,
+  "xml_filename_field_mismatch": 0,
+  "example_xml": "\n<annotation>\n    <folder>images</folder>\n    <filename>hard_hat_workers0.png</filename>\n    <size>\n        <width>416</width>\n        <height>416</height>\n        <depth>3</depth>\n    </size>\n    <segmented>0</segmented>\n    <object>\n        <name>helmet</name>\n        <pose>Unspecified</pose>\n        <truncated>0</truncated>\n        <occluded>0</occluded>\n        <difficult>0</difficult>\n        <bndbox>\n            <xmin>357</xmin>\n            <ymin>116</ymin>\n            <xmax>404</xmax>\n            <ymax>175</ymax>\n        </bndbox>\n    </object>\n    <object>\n        <name>helmet</name>\n        <pose>Unspecified</pose>\n        <truncated>0</truncated>\n        <occluded>0</occluded>\n        <difficult>0</difficult>\n        <bndbox>\n            <xmin>4</xmin>\n            <ymin>146</ymin>\n            <xmax>39</xmax>\n            <ymax>184</ymax>\n        </bndbox>\n    </object>\n    <object>\n        <name>helmet</name>\n        <pose>Unspecified</pose>\n        <truncated>0</truncated>\n        <occluded>0</occluded>\n        <difficult>0</difficult>\n        <bndbox>\n            <xmin>253</xmin>\n            <ymin>139</ymin>\n            <xmax>275</xmax>\n            <ymax>177</ymax>\n        </bndbox>\n    </object>\n    <object>\n        <name>helmet</name>\n        <pose>Unspecified</pose>\n        <truncated>0</truncated>\n        <occluded>0</occluded>\n        <difficult>0</difficult>\n        <bndbox>\n            <xmin>300</xmin>\n            <ymin>145</ymin>\n            <xmax>323</xmax"
+}

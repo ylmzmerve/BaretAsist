@@ -1,0 +1,86 @@
+{
+  "split": "test",
+  "weights": "model/weights/best.pt",
+  "imgsz": 416,
+  "overall": {
+    "precision": 0.9161,
+    "recall": 0.8401,
+    "mAP50": 0.9106,
+    "mAP50-95": 0.575
+  },
+  "per_class": {
+    "helmet": {
+      "precision": 0.934,
+      "recall": 0.8359,
+      "mAP50": 0.922,
+      "mAP50-95": 0.583
+    },
+    "head": {
+      "precision": 0.8982,
+      "recall": 0.8442,
+      "mAP50": 0.8992,
+      "mAP50-95": 0.567
+    }
+  },
+  "speed_ms_per_image": {
+    "preprocess": 0.64,
+    "inference": 44.14,
+    "loss": 0.0,
+    "postprocess": 0.22
+  },
+  "counting": {
+    "conf_threshold": 0.35,
+    "iou_match_threshold": 0.5,
+    "test_images": 750,
+    "box_level": {
+      "tp": 3221,
+      "wrong_cls": 34,
+      "fp": 263,
+      "fn": 539
+    },
+    "count_exact_match_rate": 0.5653,
+    "count_mean_abs_error_per_image": 0.867,
+    "gt_total": {
+      "helmet": 2889,
+      "head": 905
+    },
+    "pred_total": {
+      "helmet": 2648,
+      "head": 870
+    },
+    "image_level_violation_detection": {
+      "description": "Görselde en az bir baretsiz kişi var mı? (gerçek vs tahmin)",
+      "tp": 121,
+      "fp": 24,
+      "fn": 18,
+      "tn": 587,
+      "precision": 0.8345,
+      "recall": 0.8705,
+      "accuracy": 0.944
+    },
+    "confusion_matrix": {
+      "rows_predicted_cols_true": [
+        "helmet",
+        "head",
+        "background"
+      ],
+      "matrix": [
+        [
+          2444,
+          12,
+          192
+        ],
+        [
+          22,
+          777,
+          71
+        ],
+        [
+          423,
+          116,
+          0
+        ]
+      ]
+    }
+  }
+}

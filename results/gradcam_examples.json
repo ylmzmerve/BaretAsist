@@ -1,0 +1,50 @@
+[
+  {
+    "image": "hard_hat_workers3637.png",
+    "case": "Başarılı: karışık sahne, tüm kişiler doğru",
+    "gt": {
+      "helmet": 8,
+      "head": 3
+    },
+    "pred": {
+      "helmet": 8,
+      "head": 3
+    }
+  },
+  {
+    "image": "hard_hat_workers4767.png",
+    "case": "Başarısız: küçük/uzak başlar kaçırıldı",
+    "gt": {
+      "helmet": 68,
+      "head": 0
+    },
+    "pred": {
+      "helmet": 34,
+      "head": 0
+    }
+  },
+  {
+    "image": "hard_hat_workers693.png",
+    "case": "Zor koşul: karanlık sahne",
+    "gt": {
+      "helmet": 1,
+      "head": 10
+    },
+    "pred": {
+      "helmet": 0,
+      "head": 9
+    }
+  },
+  {
+    "image": "hard_hat_workers1130.png",
+    "case": "Başarısız: baretsiz kişi 'baretli' sanıldı",
+    "gt": {
+      "helmet": 1,
+      "head": 4
+    },
+    "pred": {
+      "helmet": 5,
+      "head": 0
+    }
+  }
+]

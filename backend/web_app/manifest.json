@@ -1,0 +1,17 @@
+{
+  "name": "BaretAsist – Baret Tespiti",
+  "short_name": "BaretAsist",
+  "lang": "tr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F4F5F7",
+  "theme_color": "#F4F5F7",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

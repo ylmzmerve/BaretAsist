@@ -1,0 +1,120 @@
+{
+  "Temel: sıfırdan": {
+    "overall": {
+      "precision": 0.8536,
+      "recall": 0.6909,
+      "mAP50": 0.7876,
+      "mAP50-95": 0.4548
+    },
+    "per_class": {
+      "helmet": {
+        "precision": 0.8943,
+        "recall": 0.6867,
+        "mAP50": 0.8015,
+        "mAP50-95": 0.4728
+      },
+      "head": {
+        "precision": 0.813,
+        "recall": 0.695,
+        "mAP50": 0.7737,
+        "mAP50-95": 0.4368
+      }
+    },
+    "at_conf_0.35": {
+      "head_recall": 0.6906,
+      "head_to_helmet_rate": 0.0166,
+      "helmet_recall": 0.6819,
+      "confusion_matrix_pred_rows_true_cols": [
+        [
+          1970,
+          15,
+          180
+        ],
+        [
+          27,
+          625,
+          79
+        ],
+        [
+          892,
+          265,
+          0
+        ]
+      ]
+    },
+    "train_time_min": 114.4,
+    "val_mAP50_per_epoch": [
+      0.06163,
+      0.34575,
+      0.47236,
+      0.57277,
+      0.6377,
+      0.70133,
+      0.70516,
+      0.74881,
+      0.77286,
+      0.79393,
+      0.80041,
+      0.81428
+    ]
+  },
+  "Önerilen: transfer": {
+    "overall": {
+      "precision": 0.9107,
+      "recall": 0.8612,
+      "mAP50": 0.9213,
+      "mAP50-95": 0.5857
+    },
+    "per_class": {
+      "helmet": {
+        "precision": 0.9261,
+        "recall": 0.8615,
+        "mAP50": 0.9329,
+        "mAP50-95": 0.5959
+      },
+      "head": {
+        "precision": 0.8952,
+        "recall": 0.8608,
+        "mAP50": 0.9096,
+        "mAP50-95": 0.5755
+      }
+    },
+    "at_conf_0.35": {
+      "head_recall": 0.863,
+      "head_to_helmet_rate": 0.0133,
+      "helmet_recall": 0.8775,
+      "confusion_matrix_pred_rows_true_cols": [
+        [
+          2535,
+          12,
+          255
+        ],
+        [
+          6,
+          781,
+          78
+        ],
+        [
+          348,
+          112,
+          0
+        ]
+      ]
+    },
+    "train_time_min": 116.4,
+    "val_mAP50_per_epoch": [
+      0.82271,
+      0.85297,
+      0.79106,
+      0.86115,
+      0.87184,
+      0.89353,
+      0.89966,
+      0.90201,
+      0.91186,
+      0.91522,
+      0.92101,
+      0.92687
+    ]
+  }
+}

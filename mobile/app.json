@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "BaretAsist",
+    "slug": "baretasist",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.baretasist.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.baretasist.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "BaretAsist, analiz edilecek şantiye fotoğrafını seçebilmeniz için galerinize erişir.",
+          "cameraPermission": "BaretAsist, analiz edilecek şantiye fotoğrafını çekebilmeniz için kameranızı kullanır.",
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}
